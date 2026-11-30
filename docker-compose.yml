@@ -26,5 +26,5 @@ services:
     devices:
       - /dev/ttyTHS1:/dev/ttyTHS1
       - /dev/video0:/dev/video0
-      - /dev/i2c-1:/dev/i2c-1
+      - /dev/i2c-7:/dev/i2c-7   # BNO055 IMU, header pins 3/5
     command: /bin/bash -c "tail -f /dev/null"

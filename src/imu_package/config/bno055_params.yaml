@@ -3,9 +3,19 @@
     # I2C Configuration
     i2c_bus: 7            # Based on your i2cdetect results
     i2c_address: 0x28     # Based on your i2cdetect results
-    
+
     # Publishing rate in Hz
     publish_rate: 50.0
-    
+
     # Frame ID for the IMU
     frame_id: 'imu_link'
+
+    # 'ndof': fuses the magnetometer, absolute heading, but motors and
+    #         batteries nearby can make the heading jump.
+    # 'imuplus': no magnetometer, heading drifts slowly but never jumps.
+    fusion_mode: 'ndof'
+
+    # Diagonal covariance entries (x, y, z). Placeholders, not measured yet.
+    orientation_variance: 0.01
+    angular_velocity_variance: 0.01
+    linear_acceleration_variance: 0.01
